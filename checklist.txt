@@ -1,2 +1,3 @@
 login Testing
 Registration testing
+Password reset testing
