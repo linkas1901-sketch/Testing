@@ -4,3 +4,4 @@
 4. Change password
 5. Save changes
 6. Validate error messages
+7. Verify logout after password change
