@@ -1,0 +1,6 @@
+1. Open profile page
+2. Edit username
+3. Upload avatar
+4. Change password
+5. Save changes
+6. Validate error messages
